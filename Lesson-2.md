@@ -1,4 +1,3 @@
-# ICP 2
 
 # a. Description about the ICP
 
