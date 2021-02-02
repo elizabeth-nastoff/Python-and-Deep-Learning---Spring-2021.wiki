@@ -1,9 +1,9 @@
 
-# a. Description about the ICP
+# A. Description about the ICP
 
 This ICP utilizes loops, lits tuples, and functions with python
 
-# b.Objective 
+# B. Objective 
 
 ### Part 1
 
@@ -17,7 +17,7 @@ Take a non-negative integer and show the steps it takes to reduce that number to
 
 implement a program to print the wordcount of a file.
 
-# c. Design/ implementation
+# C. Design/ implementation
 
 ### Part 1
 
@@ -42,16 +42,16 @@ I first created a sample text document that consisted of a couple paragraphs fro
 
 
 
-# d. Video link 
+# D. Video link 
 
 https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%202/Video%20Overview.mkv
 
-# e. Conclusion 
-### i. What you have learned from the ICP 
+# E. Conclusion 
+### I. What you have learned from the ICP 
 
 This ICP was a nice review of some basic python concepts. There was no new information here.
 
-## ii. What challenge you have faced
+## II. What challenge you have faced
 
 One detail that tends to slip my mind is all the string manipulation functions that are used for the word count. On my first run, it was still outputting symbols and numbers so I had to figure out how to appropriately exclude them from being counted.
 
