@@ -45,6 +45,8 @@ I first created a sample text document that consisted of a couple paragraphs fro
 
 # d. Video link 
 
+https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%202/Video%20Overview.mkv
+
 # e. Conclusion 
 ### i. What you have learned from the ICP 
 
