@@ -4,26 +4,45 @@ This lesson we will use image classification on hand written digits in a dataset
 
 original source code:
 
+https://umkc.box.com/s/10nrlk6216fncengv7qxbbw5o9vgc3hs
 
 # B. Objective 
 
 ### Part 1
 
+Plot the loss and accuracy for both training data and validation data using the history object in the source code.
 
 ### Part 2
 
+Plot one of the images in the test data, and then do inferencing to check what is the prediction of the model on that single image
 
 ### Part 3
 
+We had used 2 hidden layers and Relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens
+
+### Part 4
+
+Run the same code without scaling the images and check the performance
 
 # C. Design/ implementation
 
 ### Part 1
 
+Here is the output without changing any of the code:
+
 ![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson2/screenshots/1.png)
 
+Loss for training and validation data:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson2/screenshots/loss_graph.png)
+
+Accuracy for training and validation data:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson2/screenshots/acc_graph.png)
 
 ### Part 2
+
+
 
 ### Part 3
 
