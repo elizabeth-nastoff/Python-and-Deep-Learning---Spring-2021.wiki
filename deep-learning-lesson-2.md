@@ -72,6 +72,7 @@ Accuracy has slightly lowered and loss has slightly increased.
 
 # D. Video link 
 
+https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson2/ML%20ICP2%20Video.mkv
 
 # E. Conclusion 
 ### I. What you have learned from the ICP 
