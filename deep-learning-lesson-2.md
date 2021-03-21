@@ -42,11 +42,27 @@ Accuracy for training and validation data:
 
 ### Part 2
 
+This is how I picked out the image at test_data[0]. The title of the image outputted is the predicted value, 7, which is correct.
 
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson2/screenshots/pt%202_code.png)
+
+Output:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson2/screenshots/pt%202_output.png)
 
 ### Part 3
 
+Here I replaced Relu activation with sigmoid
 
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson2/screenshots/pt%203_code.png)
+
+Output:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson2/screenshots/pt%203_output.png)
+
+### Part 4
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson2/screenshots/pt%204_code.png)
 
 # D. Video link 
 
