@@ -60,9 +60,15 @@ Output:
 
 ![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson2/screenshots/pt%203_output.png)
 
+The accuracy is nearly the same but loss has decreased.
+
 ### Part 4
 
-![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson2/screenshots/pt%204_code.png)
+All I did here was comment out the lines of code that scaled the data. This was still preformed using sigmoid activation.
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson2/screenshots/pt4.png)
+
+Accuracy has slightly lowered and loss has slightly increased. 
 
 # D. Video link 
 
@@ -70,5 +76,8 @@ Output:
 # E. Conclusion 
 ### I. What you have learned from the ICP 
 
+This was my first time using images instead of numeric data on these types of algorithms. It's almost nicer to input and not spending as much time cleaning a numeric csv file.
 
 ## II. What challenge you have faced
+
+Since accuracy and loss didn't appear to significantly change, I'm unsure if I followed the correct steps in altering the model.
