@@ -1,5 +1,6 @@
 # A. Description about the ICP
 
+This lesson covers Image classification with CNN
 
 # B. Objective 
 
