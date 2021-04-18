@@ -59,18 +59,64 @@ A portion of the model was already provided. So here is the complete model after
 
 ![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson%204%20(ICP%2011)/Screenshots/pt1_model.png)
 
-I was forced to cut off the Epochs at 5, still taking a significant amount of time to run.
+The code originally was set to run 25 epochs. This was taking a significant amount of time. I had to end the processing before it could finish.
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson%204%20(ICP%2011)/Screenshots/pt2_output_C.png)
+
+I decided to set epochs to 5:
 
 ![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson%204%20(ICP%2011)/Screenshots/pt1_output.png)
 
-Even though accuracy is only 57%, you can see it increased with every epoch. So, i'd assume running it on the full 25 epochs would have produced very good results.
+Even though accuracy is only 57%, you can see it increased with every epoch. So, I'd assume running it on the full 25 epochs would have produced very good results.
 
 ### Part 2
 
+I used this code to view the first 4 images from the training data.
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson%204%20(ICP%2011)/Screenshots/pt2_code_A.png)
+
+Output:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson%204%20(ICP%2011)/Screenshots/pt2_output_A.png)
+
+You can see the images are blurry, but there is a frog, truck, truck, and deer.
+
+I implemented this code after the model ran:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson%204%20(ICP%2011)/Screenshots/pt2_code_B.png)
+
+Output:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson%204%20(ICP%2011)/Screenshots/pt2_output_B.png)
+
+it only prints "6, 8, 9, 6". This is how the photos are categorized.
+
+Categories:
+
+0: airplane
+1: automobile
+2: bird
+3: cat
+4: deer
+5: dog
+6: frog
+7: horse
+8: ship
+9: truck
+
+So, the frog and second truck are correct. The first truck was predicted to be a ship and the deer was predicted to be a frog.
+
+However, you'll notice I only let it run for one epoch and produced an accuracy of only 32.28%. If I was able to let it process for longer, it would have changed the outcome.
 
 ### Part 3
 
+Accuracy Graph:
 
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson%204%20(ICP%2011)/Screenshots/pt3_output_Acc.png)
+
+Loss Graph:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson%204%20(ICP%2011)/Screenshots/pt3_output_Loss.png)
 
 
 # D. Video link 
