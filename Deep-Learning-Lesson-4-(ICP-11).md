@@ -118,6 +118,7 @@ Loss Graph:
 
 ![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson%204%20(ICP%2011)/Screenshots/pt3_output_Loss.png)
 
+You can see accuracy steadily increases while loss steadily decreases. This is good.
 
 # D. Video link 
 
@@ -125,5 +126,10 @@ Loss Graph:
 # E. Conclusion 
 ### I. What you have learned from the ICP 
 
+This ICP went over details of a Convolutional Neural Network. Since this is what my group is doing for a project, it was beneficial for me.
 
 ## II. What challenge you have faced
+
+I was very confused about the original source code not running. It was a challenge to troubleshoot and correct the errors.
+
+Additionally, the code taking so long to process is an issue. Therefore I'm unable to achieve the models full potential. I'm unsure if that's all my machine is capable of, or if I can alter settings or implement code aid in this issue.
