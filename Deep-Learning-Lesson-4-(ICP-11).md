@@ -122,6 +122,7 @@ You can see accuracy steadily increases while loss steadily decreases. This is g
 
 # D. Video link 
 
+https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson%204%20(ICP%2011)/ICP%2011%20video.mkv
 
 # E. Conclusion 
 ### I. What you have learned from the ICP 
