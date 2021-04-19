@@ -97,6 +97,7 @@ Code:
 A sentence is taken as input. The line senList.split(" ") separates the words and places them into values of a list. The list is then iterated through with a while loop. Each word is assigned to a new list but if it is "python" it is replaced by "pythons". This is case sensitive so if any letter in "python" is capital, it will not be switched to "pythons". Lastly the list is converted back to a string and outputted. 
 
 Output:
+
 ![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%201/Screen%20Shots/pt3_output.png)
 
 # D. Video link 
