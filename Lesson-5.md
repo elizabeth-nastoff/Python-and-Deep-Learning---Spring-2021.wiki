@@ -1,6 +1,10 @@
 # A. Description about the ICP
 
-This lesson covers linear and multiple regression. 
+This lesson covers regression models. 
+
+Regression models assume a relationship between one dependent variable and the explanatory variable(s). An equation is applied to define this relationship
+
+Linear regression assumes a linear relationship between the outcome and the predictor variables. A Linear Function equation is applied. It can be both simple (1 Explanatory variable) or multiple (2+ Explanatory Variables). 
 
 # B. Objective 
 
