@@ -78,7 +78,11 @@ When I thought all the appropriate changes were made, I kept receiving this erro
 
 ![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson%205%20(ICP%2012)/screenshots/pt3_error.png)
 
-I tried making changes to the loss function and encoding, but couldn't get the code to run. Then, I changed the last dense layer from size 3 to 2. This seems to be my solution, as the code ran
+I tried making changes to the loss function and encoding, but couldn't get the code to run. Then, I changed the last dense layer from size 3 to 2. This seems to be my solution, as the code ran.
+
+Here is the edited model:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Deep%20Learning%20Lesson%205%20(ICP%2012)/screenshots/pt3_model.png)
 
 output:
 
