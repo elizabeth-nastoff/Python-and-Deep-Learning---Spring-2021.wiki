@@ -130,6 +130,8 @@ The s-squared and RMSE values still aren't amazing, but it was the best results 
 
 # D. Video link 
 
+https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/video_5.mkv
+
 # E. Conclusion 
 ### I. What you have learned from the ICP 
 
