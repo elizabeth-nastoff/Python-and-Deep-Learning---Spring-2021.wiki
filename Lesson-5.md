@@ -72,6 +72,25 @@ Scatter plot after outliers are dropped:
 
 ### Part 2
 
+Load in data and preprocessing:
+
+Here the non-numeric features, "City Group" and "Type" are encoded using fit_transform. Next missing values are dropped. Then I removed outliers of 'revenue. Now X is assigned everything except 'Id' and 'revenue' while y is 'revenue'.
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/pt2_codeA.png)
+
+Linear regression model output:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/pt2_outputA.png)
+
+You can see our Linear Regression Model did not turn out very linear. Some values are where we want them, but not most.
+
+R-squared and RMSE:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/pt2_outputB.png)
+
+The R-squared value is ~ -1.52. Since it is negative, that means the model fits worse than a horizontal line. 
+
+The RMSE value is ~ 0.376 
 
 ### Part 3
 
