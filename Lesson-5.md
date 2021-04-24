@@ -54,6 +54,22 @@ R-squared and RMSE score:
 
 ### Part 1
 
+Code to view scatter plot:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/pt1_codeB.png)
+
+Scatter plot of Garage Area to Sales Price without changes:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/pt1_A.png)
+
+By visually judging the first scatter plot, I decided anything with a Garage Area less than 175 or greater than 1000 was an outlier. So here I manually removed the values that fit those conditions.
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/pt1_codeA.png)
+
+Scatter plot after outliers are dropped:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/pt1_B.png)
+
 ### Part 2
 
 
