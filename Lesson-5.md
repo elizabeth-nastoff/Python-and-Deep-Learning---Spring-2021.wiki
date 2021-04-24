@@ -24,7 +24,7 @@ Build a model on top of the 5 most correlated features to the target label (reve
 
 original source code output: 
 
-**Preprocessing.py **
+**Preprocessing.py**
 
 Skewness Graph:
 
