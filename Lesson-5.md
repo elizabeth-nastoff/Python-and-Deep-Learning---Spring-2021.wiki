@@ -94,12 +94,47 @@ The RMSE value is ~ 0.376
 
 ### Part 3
 
+This code plots a visual graph of the predictors with the most correlated to revenue:
 
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/pt3_codeA.png)
+
+Graph of features:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/pt3_outputA.png)
+
+So, I took the top 5 values, P28, P26, P29, P11, and P9 as the only predictors.
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/pt3_codeB.png)
+
+Graph:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/pt3_outputB.png)
+
+R-squared and RMSE
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/pt3_outputC.png)
+
+The results are slightly better, but still not great. So, I decided to try a different approach to pick the most relevant features. 
+
+This code output the top and bottom 5 features on correlation to revenue. The results are P2, P28, P6, P21, and P11. Two out of 5 of these are the same as the previous measurment.
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/part%203(1)_code.png)
+
+Output:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/pt3(1)_outputB.png)
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/pt3(1)_outputA.png)
+
+The s-squared and RMSE values still aren't amazing, but it was the best results so far.
 
 # D. Video link 
 
 # E. Conclusion 
 ### I. What you have learned from the ICP 
 
+This lesson I enjoyed messing around with different ways to change a linear regression model. Each detail really did change the outcome.
 
 ## II. What challenge you have faced
+
+It was challenging to see poor results and grasp what could be changed to get a better outcome.
