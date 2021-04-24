@@ -22,9 +22,9 @@ Build a model on top of the 5 most correlated features to the target label (reve
 
 # C. Design/ implementation
 
-**Output before changes:**
+original source code output: 
 
-Preprocessing.py 
+**Preprocessing.py **
 
 Skewness Graph:
 
@@ -34,9 +34,23 @@ Overall Quality vs Sales Price:
 
 ![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/2.png)
 
+Skew, correlation of numeric features to Sale price, and Quality pivot:
+
 ![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/3.png)
 
+Count of null values: 
+
 ![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/4.png)
+
+**regression.py**
+
+Linear Regression Model of Actual Price to Predicted Price:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/5.png)
+
+R-squared and RMSE score:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/6.png)
 
 ### Part 1
 
