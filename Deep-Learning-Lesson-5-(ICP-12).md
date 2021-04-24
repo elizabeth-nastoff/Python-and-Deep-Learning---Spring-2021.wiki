@@ -2,8 +2,6 @@
 
 This lesson covers types of ANNs and recurrent neural network. 
 
-LSTM
-
 RNN - Recurrent Neural Network - networks contain loops instead of being feed-forward.
 
 LSTM - Long Short Term Memory - uses "gates" that only lets select information though. 
