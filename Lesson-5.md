@@ -22,6 +22,22 @@ Build a model on top of the 5 most correlated features to the target label (reve
 
 # C. Design/ implementation
 
+**Output before changes:**
+
+Preprocessing.py 
+
+Skewness Graph:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/1.png)
+
+Overall Quality vs Sales Price:
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/2.png)
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/3.png)
+
+![](https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob/master/Lesson%205/screenshots/4.png)
+
 ### Part 1
 
 ### Part 2
