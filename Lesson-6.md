@@ -103,6 +103,8 @@ https://github.com/elizabeth-nastoff/Python-and-Deep-Learning---Spring-2021/blob
 # E. Conclusion 
 ### I. What you have learned from the ICP 
 
+PCA was a new concept to me. It seems to be a very useful tool for good results.
 
-## II. What challenge you have faced
+### II. What challenge you have faced
 
+I thought it was difficult to decide the optimal value for k. The elbow graphs don't give an exact result, they have to be interpreted. But after changing the K value around, I think I choice the right ones, it just took some time.
